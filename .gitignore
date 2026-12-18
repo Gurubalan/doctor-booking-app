@@ -1,0 +1,17 @@
+# secrets: only the names-only example may be committed
+.env*
+!.env.example
+
+# dependencies and build output
+node_modules/
+.next/
+out/
+build/
+coverage/
+*.tsbuildinfo
+next-env.d.ts
+
+# tools and system files
+.vercel
+.DS_Store
+npm-debug.log*
